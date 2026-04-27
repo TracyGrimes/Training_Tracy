@@ -1,0 +1,8 @@
+---
+title: "Test webpage"
+format: html
+---
+
+```{r}
+datatable(delta_visits)
+```
