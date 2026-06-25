@@ -6,3 +6,20 @@ format: html
 ```{r}
 datatable(delta_visits)
 ```
+
+## Show an interactive map
+```{r}
+restoration_sites <- delta_visits %>%
+  clean_names() %>%
+  distinct(restore_loc = eco_restore_approximate_location,
+           latitude, longitude) %>%
+  drop_na(latitude, longitude)
+
+leaflet(restoration_sites) %>%
+  addTiles() %>%
+  addMarkers(
+    lng   = ~longitude,
+    lat   = ~latitude,
+    popup = ~restore_loc
+  )
+```

@@ -1,0 +1,66 @@
+---
+title: "Function Practice"
+author: "Tracy Grimes"
+format: html
+---
+
+
+```{r}
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(purrr) ### for iteration using map() family of \
+install.packages("palmerpenguins")
+library(palmerpenguins)
+```
+
+```{r}
+## syntax
+my_function <- function(argument1, argument2) {
+  <code that performs some well defined task>
+  return(result)
+}
+
+## call function
+result <- my_function(argument1 = value1, argument2 = value2)
+```
+
+```{r}
+airtemps <- c(212, 30.3, 78, 32)
+celsius1 <- (airtemps[1] - 32) * 5/9
+
+convert_f_to_c <- function(fahr) {
+    celsius <- (fahr - 32) * 5/9
+    return(celsius) # important for more complex functions
+}
+
+celsisus1a <- convert_f_to_c(fahr = airtemps[1])
+celsisus1a == celsius1
+
+convert_f_to_c(fahr = airtemps)
+```
+
+```{r}
+convert_temp <- function(t, scale = 'f') {
+    if(scale == 'c') {
+        result <- t * 9/5 + 32
+    } else {
+        result <- (t-32) * 5/9
+    }
+    return(result)
+}
+
+convert_temp(t = airtemps, scale = 'c')
+```
+
+```{r}
+fish_l_to_w <- function (L) {
+    a <- 0.00057
+    b <- 2.9
+    W <- a * L^b
+    return(round(W,2))
+}
+
+test_vec <- c(30, 42, 60)
+fish_l_to_w(L = test_vec)
+```

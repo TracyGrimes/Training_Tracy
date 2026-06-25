@@ -1,0 +1,40 @@
+---
+title: "My Analysis"
+author: "Tracy"
+format: 
+  html:
+    embed-resources: true
+    toc: true
+    number-sections: true
+execute:
+  message: false
+  warning: false
+---
+
+# NCEAS Training Day 3
+
+## Quarto practice
+
+**bold**
+
+*italic*
+
+[class materials](https://nceas-learning-hub.github.io/2026_delta_week1/s10_r_quarto_literate_analysis.html)
+
+- winter-run
+- spring-run
+- fall-run
+- late fall-run
+
+1.  number 1
+2.  number 2
+3.  number 3
+
+```{r}
+x <- 4 * 8
+
+hights_ft <- c(5.2, 6.0, 5.7)
+
+coef <- 3.14
+
+```

@@ -47,3 +47,7 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+
+# ignore AK spatial files
+data/ak_regions
